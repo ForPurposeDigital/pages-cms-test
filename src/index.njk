@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ site.title }}</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>{{ site.title }}</h1>
+      <p>{{ site.tagline }}</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <p>{{ site.intro }}</p>
+    </section>
+    <section aria-labelledby="team-h">
+      <h2 id="team-h">Our team</h2>
+      <div class="grid">
+        {% for m in team.members %}
+        <article class="card">
+          {% if m.photo %}<img src="{{ m.photo }}" alt="Photo of {{ m.name }}" loading="lazy">{% endif %}
+          <div class="body">
+            <h3>{{ m.name }}</h3>
+            <p class="role">{{ m.role }}</p>
+            <p>{{ m.bio }}</p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    <section aria-labelledby="projects-h">
+      <h2 id="projects-h">Our projects</h2>
+      <div class="grid">
+        {% for p in projects.projects %}
+        <article class="card">
+          {% if p.image %}<img src="{{ p.image }}" alt="" loading="lazy">{% endif %}
+          <div class="body">
+            <h3>{{ p.title }}</h3>
+            <p>{{ p.summary }}</p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      {% if site.instagram %}<a class="btn" href="{{ site.instagram }}">Follow us on Instagram</a>{% endif %}
+    </div>
+  </footer>
+</body>
+</html>

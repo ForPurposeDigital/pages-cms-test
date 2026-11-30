@@ -1,0 +1,7 @@
+{
+  "members": [
+    { "name": "Ana Soares", "role": "Chairperson", "photo": "/images/placeholder-1.svg", "bio": "Ana founded the group and leads our community events." },
+    { "name": "Joao Pereira", "role": "Treasurer", "photo": "/images/placeholder-2.svg", "bio": "Joao keeps the books and manages our small grants." },
+    { "name": "Maria Lopes", "role": "Volunteer Coordinator", "photo": "/images/placeholder-3.svg", "bio": "Maria looks after our volunteers and weekly programs." }
+  ]
+}

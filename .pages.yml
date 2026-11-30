@@ -1,0 +1,65 @@
+media:
+  input: src/images
+  output: /images
+
+content:
+  - name: site
+    label: Home page
+    type: file
+    path: src/_data/site.json
+    fields:
+      - name: title
+        label: Organisation name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: intro
+        label: Introduction
+        type: text
+      - name: instagram
+        label: Instagram link
+        type: string
+
+  - name: team
+    label: Our team
+    type: file
+    path: src/_data/team.json
+    fields:
+      - name: members
+        label: Team members
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: role
+            label: Role
+            type: string
+          - name: photo
+            label: Photo
+            type: image
+          - name: bio
+            label: Short bio
+            type: text
+
+  - name: projects
+    label: Our projects
+    type: file
+    path: src/_data/projects.json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project name
+            type: string
+          - name: summary
+            label: Summary
+            type: text
+          - name: image
+            label: Image (optional)
+            type: image
